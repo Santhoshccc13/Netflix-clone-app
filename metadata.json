@@ -1,0 +1,6 @@
+{
+  "name": "Reelvault",
+  "description": "A cinema streaming web app with user profiles and a hybrid recommendation engine powered by content and collaborative filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
